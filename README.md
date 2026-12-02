@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Client TCP Chat Application (Python Socket Programming)
 
 A real-time chat server and client built from scratch with Python sockets and threads. Multiple clients connect to one server over TCP, exchange broadcast and private messages, and see who is online. It uses a custom application protocol (JSON messages framed by newlines) and includes unit and integration tests.
@@ -221,3 +222,8 @@ Copyright (c) 2026 Nandini Dhondge
 Copyright (c) 2026 Kunal Dongare
 
 
+=======
+# network-chatting-appplication
+>>>>>>> 231ea609fdca22ec00bc35a1107da14fe5ee07df
+#   n e t w o r k - c h a t t i n g - a p p p l i c a t i o n  
+ 
