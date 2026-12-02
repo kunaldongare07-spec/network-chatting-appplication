@@ -88,7 +88,7 @@ Requires Python 3.8 or newer. No packages to install.
 
 
 ```bash
-git clone https://github.com/NandiniD1005/Network-chat-application.git
+git clone  https://github.com/kunaldongare07-spec/Smart-Employee-Management-System.git
 cd Network-chat-application
 python --version
 
